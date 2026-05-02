@@ -1,0 +1,22 @@
+<RCC>
+    <qresource prefix="/LineCrafters">
+        <file>img/back.png</file>
+        <file>img/brokenline.png</file>
+        <file>img/create.png</file>
+        <file>img/create2.png</file>
+        <file>img/exit.png</file>
+        <file>img/forward.png</file>
+        <file>img/frame.png</file>
+        <file>img/frame2.png</file>
+        <file>img/line.png</file>
+        <file>img/open.png</file>
+        <file>img/point.png</file>
+        <file>img/rectangle.png</file>
+        <file>img/save.png</file>
+        <file>img/scale.png</file>
+        <file>img/decrease.png</file>
+        <file>img/scale_1.png</file>
+        <file>img/delete.png</file>
+	<file>img/palette.png</file>
+    </qresource>
+</RCC>
