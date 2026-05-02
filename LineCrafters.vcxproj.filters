@@ -1,0 +1,459 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>qml;cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>qrc;rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Translation Files">
+      <UniqueIdentifier>{639EADAA-A684-42e4-A9AD-28FC9BCB8F7C}</UniqueIdentifier>
+      <Extensions>ts</Extensions>
+    </Filter>
+    <Filter Include="Header Files\View">
+      <UniqueIdentifier>{39da62ca-c629-4ebb-9814-f45feadc5ef7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View">
+      <UniqueIdentifier>{40b80947-0a6e-45ca-9f12-655731fb7d7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Controller">
+      <UniqueIdentifier>{a31085b4-645c-42f7-b467-a7acde4522ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Model">
+      <UniqueIdentifier>{d869b606-8870-49a9-b80d-e7f66c1e7bbd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Primitives">
+      <UniqueIdentifier>{8899b92c-67fa-4265-8706-55b9fda9dcf1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Model">
+      <UniqueIdentifier>{cec65118-9255-4b4e-83cf-482f7cbd8ba9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Controller">
+      <UniqueIdentifier>{6858e741-a415-477f-a8e1-3f9452c8807f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Model">
+      <UniqueIdentifier>{cec65118-9255-4b4e-83cf-482f7cbd8ba9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Primitives">
+      <UniqueIdentifier>{33e2a65e-ea11-4367-b116-0376205411b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Controller\Tools">
+      <UniqueIdentifier>{60a13d01-cc79-43a3-a211-35e838c57363}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Controller\Tools">
+      <UniqueIdentifier>{02646488-0f6a-40b5-87d8-835cf06f4b97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Controller\Commands">
+      <UniqueIdentifier>{b12a4901-2bbf-4bb4-90e5-067aff6af7b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Controller\Commands">
+      <UniqueIdentifier>{e37260f3-0a45-4115-b0df-cea7a813605d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Serializer">
+      <UniqueIdentifier>{5de73a64-e2a8-41f2-8940-ac564ee6ec32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Serializer">
+      <UniqueIdentifier>{8d6f7b5c-1099-4b6f-8061-a6296a64db89}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="Source\LineCrafters.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <ClCompile Include="Source\LineCrafters.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\View\PaintArea.cpp">
+      <Filter>Source Files\View</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\Picture.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\Editor.cpp">
+      <Filter>Source Files\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\Rectangle.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\Dot.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\Line.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\View\QtPainter.cpp">
+      <Filter>Source Files\View</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Primitives\LineSegment.cpp">
+      <Filter>Source Files\Primitives</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CreateDotTool.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CreateLineTool.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CommandDeleteFigure.cpp">
+      <Filter>Source Files\Controller\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CommandAddFigure.cpp">
+      <Filter>Source Files\Controller\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\ToolFactory.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CreateRectangleByCenterRightUpTool.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CreateRectangleByVerticesTool.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\JsonSerializator.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\View\Utils.cpp">
+      <Filter>Source Files\View</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\JsonSerializatorVisitor.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\SelectedGroupTool.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\UtilitiesJson.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\JsonSerializator.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\XmlSerializator.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\JsonSerializatorVisitor.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\XmlSerializatorVisitor.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\UtilitiesJson.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\UtilitiesXml.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\FigureGabaritGetter.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Serializer\Utilities.cpp">
+      <Filter>Source Files\Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\ZoomTool.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\BrokenLine.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\Rect.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\Constants.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\Point.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CommandInvoker.cpp">
+      <Filter>Source Files\Controller\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CreateBrokenLineTool.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\MultiCommand.cpp">
+      <Filter>Source Files\Controller\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\View\MouseButtonUtils.cpp">
+      <Filter>Source Files\View</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CreateToolBase.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\SelectFigureCommands.cpp">
+      <Filter>Source Files\Controller\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\CommandMoveFigure.cpp">
+      <Filter>Source Files\Controller\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Controller\MoveTool.cpp">
+      <Filter>Source Files\Controller\Tools</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="Source\LineCrafters.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="Source\View\PaintArea.h">
+      <Filter>Header Files\View</Filter>
+    </QtMoc>
+    <QtMoc Include="Source\LineCrafters.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\Primitives\IPrimitive.h">
+      <Filter>Header Files\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\IModelObserver.h">
+      <Filter>Header Files\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\IFigure.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Primitives\Dot.h">
+      <Filter>Header Files\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\Editor.h">
+      <Filter>Header Files\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\Dot.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Primitives\LineSegment.h">
+      <Filter>Header Files\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\Line.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\Picture.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\Rectangle.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\Point.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Primitives\Ellipse.h">
+      <Filter>Header Files\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\IPainter.h">
+      <Filter>Header Files\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\QtPainter.h">
+      <Filter>Header Files\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CreateDotTool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\DefaultTool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CreateLineTool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\ITool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CommandDeleteFigure.h">
+      <Filter>Header Files\Controller\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CommandAddFigure.h">
+      <Filter>Header Files\Controller\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\ICommand.h">
+      <Filter>Header Files\Controller\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\ToolFactory.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CreateRectangleByCenterRightUpTool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CreateRectangleByVerticesTool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\ISerializer.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\Color.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\JsonSerializator.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\BaseFigure.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\SelectedGroupTool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\JsonSerializatorVisitor.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\IFigureVisitor.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\UtilitiesJson.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\AppearanceOptions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\ISerializer.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\XmlSerializator.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\DefaultProperties.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\JsonSerializator.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\XmlSerializatorVisitor.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\Utils.h">
+      <Filter>Header Files\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\UtilitiesJson.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\UtilitiesXml.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\FigureGabaritGetter.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\Utilities.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\Rect.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Serializer\SerializerFactory.h">
+      <Filter>Header Files\Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\BrokenLine.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\Constants.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CreateBrokenLineTool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\CommandDescriptions.h">
+      <Filter>Header Files\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CommandInvoker.h">
+      <Filter>Header Files\Controller\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\ZoomTool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\MouseButtonUtils.h">
+      <Filter>Header Files\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\MultiCommand.h">
+      <Filter>Header Files\Controller\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CreateToolBase.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\DefaultScale.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\Zoom.h">
+      <Filter>Header Files\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserWheelAction.h">
+      <Filter>Header Files\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+
+    <ClInclude Include="Source\Controller\Snap.h">
+      <Filter>Header Files\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\SelectFigureCommands.h">
+      <Filter>Header Files\Controller\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\View\UserMouseAction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\CommandMoveFigure.h">
+      <Filter>Header Files\Controller\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Controller\MoveTool.h">
+      <Filter>Header Files\Controller\Tools</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
